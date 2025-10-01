@@ -22,8 +22,6 @@ buildNumber.properties
 Thumbs.db
 
 # Docker
-*.tar
-docker-compose.override.yml
 
 # Logs
 *.log
